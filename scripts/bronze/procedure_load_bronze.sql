@@ -1,3 +1,23 @@
+/*
+=========================================================================================================================
+Stored Procedure: load Bronze layer (Source -> Bronze)
+=========================================================================================================================
+
+Script purpose:
+	This stored procedure loads data into the 'bronze' from external csv files.
+	It performs the following actions:
+		-Truncates the bronze tables before loading data.
+		-Uses the 'BLUK INSERT' command to load data from csv files into bronze tables.
+	Paramètres: 
+		None.
+	Usage example:
+		EXEC Bronze.load_bronze;
+
+
+*/
+
+
+
 CREATE OR ALTER PROCEDURE Bronze.load_bronze AS
 BEGIN
 	DECLARE @start_time DATETIME , @end_time DATETIME,@batch_start_time DATETIME ,@batch_end_time DATETIME;
