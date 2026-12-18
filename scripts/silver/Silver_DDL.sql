@@ -1,3 +1,15 @@
+/*
+===================================================================================
+DDL script: Create Silver Tables
+===================================================================================
+Script purpose:
+  This script create tables in the Silver shemas. Drop tables if it's already exist
+Run this script to re-define the DDL structure of 'silver' tables
+====================================================================================
+*/
+
+
+
 IF OBJECT_ID('Silver.crm_cust_info','U') IS NOT NULL
 	DROP TABLE Silver.crm_cust_info;
 
